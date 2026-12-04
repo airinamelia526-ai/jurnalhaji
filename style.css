@@ -1,0 +1,18 @@
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4ead7; color: #1f1f1f; }
+#panggung { position: fixed; inset: 0; perspective: 800px; overflow: hidden; }
+.titik {
+  position: absolute; left: 50%; top: 55%;
+  width: min(240px, 70vw); height: 240px;
+  border: 4px solid #1f6b4f; border-radius: 16px; background: #fff;
+  font-size: 24px; font-weight: 700; color: #1f1f1f; cursor: pointer;
+}
+#progres, #petunjuk {
+  position: fixed; left: 16px; right: 16px; z-index: 10;
+  background: #fff; border-radius: 12px; padding: 12px; text-align: center;
+}
+#progres { top: 16px; font-weight: 700; }
+#petunjuk { bottom: 16px; margin: 0; }
+dialog { width: min(420px, 85vw); border: 0; border-radius: 16px; padding: 20px; }
+dialog::backdrop { background: rgba(0, 0, 0, 0.5); }
+textarea { display: block; box-sizing: border-box; width: 100%; margin: 8px 0; font: inherit; }
+dialog button { min-height: 44px; padding: 0 16px; margin: 4px 4px 0 0; }
